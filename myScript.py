@@ -1,5 +1,5 @@
 def saluer(nom):
-    print("Bonjour, " + nom + "!")
+    print("Bonjour, " + nom + "!,  cest un plaisir de vous rencontrer.")
 
 
 
